@@ -1,0 +1,230 @@
+# Synthetic FAQ — Costa del Lago (demo barrio, no real PII)
+
+entries:
+  - id: residuos
+    aliases:
+      - basurero
+      - basura
+      - residuos
+      - a qué hora pasa el basurero
+      - a que hora pasa el basurero
+      - qué días pasa el basurero
+      - que dias pasa el basurero
+      - separar reciclables
+      - reciclables
+      - restos de poda
+    answer: |
+      Recolección en Costa del Lago:
+      • Basura normal: lunes, miércoles y viernes, por la mañana.
+      • Reciclables: lunes y jueves, por la tarde.
+      • Jardinería (pasto, hojas): sin día ni horario fijo.
+
+      Separación: contenedor negro = no reciclables; verde = reciclables limpios y embolsados.
+      Poda/escombros de obra: volquete, no en la vereda como basura domiciliaria.
+      Restos de poda > 1 m³: a cargo del generador (no van con el basurero domiciliario).
+    source: operativo-residuos.md
+
+  - id: laguna
+    aliases:
+      - ingresar a la laguna
+      - nadar en la laguna
+      - bañarse en la laguna
+      - se puede nadar en la laguna
+      - laguna
+    answer: |
+      Bañarse en la laguna está prohibido (art. 1.26).
+      Excepción: playa delimitada con guardavidas en temporada.
+      Para navegar (kayak, remo, vela) preguntá por embarcaciones.
+    detail: |
+      1.26: prohibido bañarse. Playa con guardavidas. Embarcaciones hasta 16 pies con chaleco.
+    source: reglamento-laguna.md
+
+  - id: pesca
+    aliases:
+      - pescar
+      - pesca
+      - se puede pescar
+    answer: |
+      Pesca deportiva con carnet del barrio, de día, catch & release.
+      Desde embarcación: a 20 m de la costa, sin fondear.
+    source: reglamento-laguna.md
+
+  - id: embarcaciones
+    aliases:
+      - embarcaciones
+      - kayak
+      - qué embarcaciones
+      - autorizacion kayak
+    answer: |
+      Permitido: remo, kayak, bote a pedal y vela hasta 16 pies, con chaleco.
+      Navegación de día. Prohibidos jet ski y motor a explosión en este demo.
+    source: reglamento-laguna.md
+
+  - id: club-house-reserva
+    aliases:
+      - reservar club house
+      - reservar el sum
+      - zoom
+      - zum
+      - reservar el zoom
+      - quincho
+      - cancelar reserva sum
+      - cancelar una reserva
+      - anticipación se puede cancelar
+      - como se reserva el sum
+      - seña
+    answer: |
+      Zoom / SUM / Club House es el mismo espacio. Reserva solo por ResidentApp.
+      Incluye salón y parrilla (no pileta). Hasta 40 personas. Uso hasta 03:00.
+      Costo: 50 litros de nafta súper en liquidación.
+      Cancelás sin cargo hasta 72 hs antes por ResidentApp; si no, 100%.
+    source: club-house.md
+
+  - id: club-house-normas
+    aliases:
+      - horario pileta
+      - pileta club house
+      - normas club house
+    answer: |
+      Pileta solo con guardavidas. El alquiler del SUM no incluye pileta.
+      El horario exacto de pileta lo confirma la administración (admin@costadelago.example).
+    source: club-house.md
+
+  - id: horario-obra
+    aliases:
+      - horario de obra
+      - horarios de obra
+      - obreros
+      - trabajar en obra
+      - en qué horarios se puede hacer obra
+    answer: |
+      Personal de obra: lunes a viernes de 8 a 17 hs.
+      No hay obra habitual sábados/domingos. Extensión solo vía obras@costadelago.example (máx. 19).
+    source: reglamento-obras.md
+
+  - id: obras-permisos
+    aliases:
+      - permiso reforma
+      - permiso de obra
+      - reforma en la casa
+    answer: |
+      Sí: reformas y ampliaciones requieren permiso de Obras Particulares (obras@costadelago.example).
+    source: reglamento-obras.md
+
+  - id: obras-escombros
+    aliases:
+      - escombros
+      - volquete
+      - contenedor de obra
+    answer: |
+      Escombros en volquete lun–vie 8:00–17:00, cubierto con lona. Prohibido en finde.
+    source: reglamento-obras.md
+
+  - id: mascotas
+    aliases:
+      - mascotas
+      - perros
+      - perro
+      - correa
+      - perro atado
+      - ladridos
+      - muerde
+      - gatos
+    answer: |
+      Animales domésticos no peligrosos; registro/vacunas; máx. 3 por lote.
+      En calles y comunes todos los perros van con correa.
+      Ladridos molestos o mordidas pueden labrarse como infracción.
+    source: reglamento-convivencia.md
+
+  - id: velocidad-maxima
+    aliases:
+      - velocidad máxima
+      - velocidad maxima
+      - a cuanto se puede andar
+      - limite de velocidad
+    answer: |
+      20 km/h en plaza, áreas comunes y Club House; 30 km/h en el resto del barrio.
+    source: reglamento-convivencia.md
+
+  - id: estacionamiento
+    aliases:
+      - estacionar en la calle
+      - estacionamiento
+      - dejar el auto en la calle
+    answer: |
+      Prohibido estacionar en forma habitual en la calle. El auto va en el lote.
+      Cortesía: máx. 30 minutos.
+    source: reglamento-convivencia.md
+
+  - id: accesos-visitas
+    aliases:
+      - visitas
+      - aviso visita
+      - autorizo un invitado
+      - como aviso que va a entrar una visita
+      - delivery
+      - rappi
+    answer: |
+      Visitas: QR por ResidentApp (o seguridad llama al titular).
+      Delivery/remis: autorización del titular; ~15 minutos para el servicio.
+    source: reglamento-accesos.md
+
+  - id: proveedores-horario
+    aliases:
+      - horario proveedores
+      - hasta qué hora pueden entrar proveedores
+      - personal de servicio horario
+    answer: |
+      Prestadores en el lote: lunes a viernes de 8:00 a 18:00.
+    source: reglamento-accesos.md
+
+  - id: infracciones
+    aliases:
+      - multa
+      - infracción
+      - a cuánto equivale una multa
+      - cuanto sale una multa
+      - apelar infracción
+      - tipo de infracciones
+    answer: |
+      Multas en litros de nafta súper. Descargo: 15 días. Sin descargo: 40% de descuento en liquidación.
+      Apelación: 10 días si supera 150 litros → infracciones@costadelago.example.
+      Tipos: tránsito y convivencia.
+    detail: |
+      Escalas típicas de convivencia en litros de nafta. Radar asigna solo.
+    source: reglamento-infracciones.md
+
+  - id: ruidos-horarios
+    aliases:
+      - fiesta
+      - música
+      - horario de silencio
+      - asado
+      - cortacésped
+      - maquinas de jardin
+    answer: |
+      Fiestas: hasta las 03:00. No hay un “horario de silencio” con otro nombre.
+      Jardinería prestadores: lun–vie 8:00–18:00. Propietario en finde: 10:00–12:00.
+    source: reglamento-convivencia.md
+
+  - id: orillas
+    aliases:
+      - orillas
+      - orillas de la laguna
+      - zonas restringidas costa
+    answer: |
+      No tengo el plano de zonas peatonales de orilla en la documentación de demo.
+      Consultalo con la administración: admin@costadelago.example.
+    source: reglamento-laguna.md
+
+  - id: vmp
+    aliases:
+      - monopatín
+      - monopatin
+      - bicicleta eléctrica
+      - bici eléctrica
+      - circular en bici
+    answer: |
+      Monopatín eléctrico (VMP): desde los 16 años, casco, máx. 30 km/h, solo el conductor.
+      Por calles del barrio; no en vereda. Bicis: permitidas en calles internas con sentido vial.
+    source: reglamento-convivencia.md

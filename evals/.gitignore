@@ -1,0 +1,5 @@
+results.json
+results.prev.json
+report.md
+__pycache__/
+.deepeval/
